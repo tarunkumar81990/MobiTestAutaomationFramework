@@ -1,0 +1,19 @@
+userPlatform: Web       # Options: Web, Mobile
+phoneOS: Android       # Options: iOS, Android
+cloudApp: BrowserStack  # Options: BrowserStack, SauceLabs, local
+appType: hybrid   # Options: native, hybrid, web
+browser: chrome
+
+# Device Configurations
+deviceName: "iPhone 14"
+platformVersion: "16.0"
+appPath: "/path/to/your/app"  # Use actual app path
+
+# Cloud Credentials
+browserStack:
+  user: "your_browserstack_username"
+  key: "your_browserstack_key"
+
+sauceLabs:
+  user: "your_sauce_username"
+  key: "your_sauce_access_key"
